@@ -1,14 +1,20 @@
-# Python
+# Python / virtual env
+.venv/
+venv/
 __pycache__/
+*.py[cod]
 *.pyc
 
-# Virtual environment
-venv/
-
-
-# Jupyter checkpoints (if notebook)
-.ipynb_checkpoints/
-
-# Model files
+# Models & data
 *.h5
 *.hdf5
+waste_dataset/
+*.csv
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Notebook
+.ipynb_checkpoints/
