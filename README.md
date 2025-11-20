@@ -36,13 +36,18 @@ python predict.py --image path_to_image
 ## 📂 File Structure
 
 ```bash
-Waste_Classification/
+WASTE_CLASSIFICATION_MAIN/
 │
-├── model/                  # Trained ML model (.h5)
-├── dataset/                # Images for training/testing
-├── scripts/                # Python scripts for prediction and preprocessing
-├── README.md               # Project information
-└── requirements.txt        # Python dependencies
+├── waste_dataset/          # Training & validation images
+│   ├── train/
+│   └── val/
+│
+├── app.py                  # Streamlit UI
+├── image classification.py # Model training script
+├── requirements.txt        # Dependencies
+├── README.md               # Project documentation
+└── .gitignore              # Git ignore rules
+
 ```
 
 ## 📝Notes
